@@ -1,0 +1,75 @@
+--- 1º ano 1º semestre ---
+DECOMP/G | Algoritmos e Programação de Computadores I (3) - Professor(a) Enrique/Ana Elisa
+DECOMP/G | Computadores e Sociedade (1) - Professor Enrique
+DEMAT/G | Geometria Analítica (2) - Professor Lindemberg 
+DECOMP/G | Lógica para Computação (2) - Professora Sandra
+DECOMP/G | Organização de Computadores (2) - Professor Josiel
+DEMAT/G | Pré-Cálculo (2) - Professora Maria Regina
+DECOMP/G | Projeto Introdutório em Computação (2) - Professor Josiel/Richard  
+
+--- 1º ano 2º semestre ---
+DEMAT/G | Álgebra Linear (2) - Professor Thiago Grando
+DECOMP/G | Algoritmos e Programação de Computadores II (3) - Professor Daniel Rigoni/Giovane
+DECOMP/G | Arquitetura de Computadores (2) - Professor Enrique
+DEMAT/G | Cálculo I (2) - Professora Maria Regina
+DECOMP/G | Extensão Universitária I (1) - Professora Ana Elisa
+DEMAT/G | Fundamentos Matemáticos para Computação (2) - Professora Francine
+DECOMP/G | Lógica Digital (2) - Professor Giovane/Cesar
+-- | Optativa I (1) - Professor random1
+
+
+--- 2º ano 1º semestre ---
+DECOMP/G | Algoritmos e Estruturas de Dados I (2) - Professora Luciane
+DECOMP/G | Banco de Dados I (2) - Professora Josiane
+DEMAT/G | Cálculo II (2) - Professora Maria Regina
+DEADM/G | Empreendedorismo (1) - Professor Marcos Fraga
+DECOMP/G | Linguagens Formais e Autômatos (2) - Professor Enrique
+DECOMP/G | Metodologia Científica para Computação (1) - Professor Richard
+DEMAT/G | Probabilidade e Estatística (2) - Professor Samuel
+DECOMP/G | Programação Orientada a Objetos I (2) - Professora Inali
+DECOMP/G | Sistemas Operacionais (2) - Professora Gisane
+
+--- 2º ano 2º semestre ---
+DECOMP/G | Algoritmos e Estruturas de Dados II (2) - Professora Luciane
+DECOMP/G | Banco de Dados II (2) - Professora Josiane
+DECOMP/G | Cálculo Numérico (2) - Professor Jotair
+DECOMP/G | Engenharia de Software I (2) - Professor Marcos Quinaia
+DECOMP/G | Extensão Universitária II (1) - Professora Ana Elisa
+DECOMP/G | Interação Humano-Computador (2) - Professor Giovane
+DECOMP/G | Paradigmas em Linguagens de Programação (2) - Professor Richard
+DECOMP/G | Programação Orientada a Objetos II (2) - Professora Inali
+
+
+--- 3º ano 1º semestre ---
+DECOMP/G | Desenvolvimento de Sistemas Web (2) - Professor Carlos
+DECOMP/G | Engenharia de Software II (2) - Professor Marcos Quinaia
+DECOMP/G | Gestão de Projetos (1) - Professora Luara
+DECOMP/G | Inteligência Artificial e Computacional I (2) - Professora Angelita
+-- | Optativa II (2) - Professor random2
+DECOMP/G | Pesquisa Operacional (2) - Professor Jotair
+DECOMP/G | Projeto e Análise de Algoritmos (2) - Professor Murilo
+DECOMP/G | Redes de Computadores (2) - Professor Marcus Prestes
+
+--- 3º ano 2º semestre ---
+DECOMP/G | Algoritmos em Grafos (2) - Professor Murilo
+DECOMP/G | Computação Gráfica e Processamento Digital de Imagens (2) - Professor Jotair/Mauro
+DECOMP/G | Desenvolvimento para Dispositivos Móveis (2) - Professor Carlos
+DECOMP/G | Inteligência Artificial e Computacional II (2) - Professora Angelita
+DECOMP/G | Mentoria em Projetos (1) - Professor Jotair/Daniel Rigoni
+DECOMP/G | Projeto em Computação (2) - Professor Enrique
+DECOMP/G | Sistemas Distribuídos (2) - Professora Gisane
+DECOMP/G | Teoria da Computação (2) - Professora Sandra
+
+
+--- 4º ano 1º semestre ---
+DECOMP/G | Compiladores (2) - Professor random3
+DECOMP/G | Computação em Nuvem e Arquitetura Orientada a Serviços (2) - Professor random1
+-- | Optativa III (2) - Professor random1
+-- | Optativa IV (2) - Professor random2
+DECOMP/G | Programação Paralela (2) - Professor random3
+DECOMP/G | Tópicos Especiais em Ciência da Computação I (2) - Professor random4 
+DECOMP/G | Trabalho de Conclusão de Curso (2) - Professor random1/random2
+
+--- 4º ano 2º semestre ---
+DECOMP/G | Estágio Supervisionado (2) - Professor random1/random3
+DECOMP/G | Tópicos Especiais em Ciência da Computação II (2) - Professor random4 
